@@ -65,4 +65,366 @@
       color: #ccd6f6;
     }
     .nav-link.active .nav-text {
-      color: #
+      color: #64ffda;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-accent/20 selection:text-accent">
+  <!-- Radial Mouse Spotlight -->
+  <div id="spotlight"></div>
+
+  <div class="mx-auto min-h-screen max-w-screen-xl px-6 py-12 md:px-12 md:py-20 lg:px-24 lg:py-0">
+    <div class="lg:flex lg:justify-between lg:gap-8">
+
+      <!-- LEFT STICKY RAIL -->
+      <header class="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-5/12 lg:flex-col lg:justify-between lg:py-24">
+        <div>
+          <h1 class="text-4xl font-bold tracking-tight text-lightestSlate sm:text-5xl">
+            <a href="#about">Jay Borkar</a>
+          </h1>
+          <h2 class="mt-3 text-lg font-medium tracking-tight text-lightSlate sm:text-xl">
+            Senior Data & Analytics Engineering Leader
+          </h2>
+          <p class="mt-4 max-w-xs leading-relaxed text-slateText">
+            Architecting 50+ TB cloud-native lakehouse platforms, dbt data models, and real-time streaming pipelines that power executive decision-making.
+          </p>
+
+          <!-- Navigation (Desktop) -->
+          <nav class="nav hidden lg:block" aria-label="In-page jump links">
+            <ul class="mt-14 w-max space-y-4">
+              <li>
+                <a class="nav-link group flex items-center py-1 active" href="#about">
+                  <span class="nav-indicator mr-4"></span>
+                  <span class="nav-text font-mono text-xs font-medium uppercase tracking-widest text-slate-400">About</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav-link group flex items-center py-1" href="#experience">
+                  <span class="nav-indicator mr-4"></span>
+                  <span class="nav-text font-mono text-xs font-medium uppercase tracking-widest text-slate-400">Experience</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav-link group flex items-center py-1" href="#stack">
+                  <span class="nav-indicator mr-4"></span>
+                  <span class="nav-text font-mono text-xs font-medium uppercase tracking-widest text-slate-400">Core Stack</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav-link group flex items-center py-1" href="#projects">
+                  <span class="nav-indicator mr-4"></span>
+                  <span class="nav-text font-mono text-xs font-medium uppercase tracking-widest text-slate-400">Projects</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav-link group flex items-center py-1" href="#education">
+                  <span class="nav-indicator mr-4"></span>
+                  <span class="nav-text font-mono text-xs font-medium uppercase tracking-widest text-slate-400">Education</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Resume Button -->
+          <div class="mt-10">
+            <a
+              href="static/Jay_Res.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 rounded border border-accent px-5 py-2.5 font-mono text-xs font-medium text-accent transition hover:bg-accent/10"
+            >
+              View Full Resume
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Social Links (LinkedIn, GitHub, Email only) -->
+        <ul class="ml-1 mt-10 flex items-center gap-6" aria-label="Social media">
+          <li>
+            <a
+              href="https://www.linkedin.com/in/jayborkar/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              class="block text-slateText transition hover:-translate-y-0.5 hover:text-accent"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/jayborkar"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              class="block text-slateText transition hover:-translate-y-0.5 hover:text-accent"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              href="mailto:jborkar@gmail.com"
+              aria-label="Email"
+              class="block text-slateText transition hover:-translate-y-0.5 hover:text-accent"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </header>
+
+      <!-- RIGHT SCROLLABLE CONTENT -->
+      <main id="content" class="pt-16 lg:w-7/12 lg:py-24">
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="mb-20 scroll-mt-24 lg:mb-28" aria-label="About me">
+          <div class="sticky top-0 z-20 -mx-6 mb-6 bg-navy/80 px-6 py-4 backdrop-blur lg:sr-only">
+            <h2 class="font-mono text-sm font-bold uppercase tracking-widest text-lightestSlate">About</h2>
+          </div>
+          <div class="space-y-5 text-base leading-relaxed">
+            <p>
+              I am a Senior Data Analytics Engineering leader with 10+ years of experience designing and building scalable, cloud-native data platforms and turning massive, complex datasets into actionable intelligence. From architecting <span class="font-medium text-lightestSlate">50+ TB lakehouse platforms</span> on AWS S3 and Snowflake to designing <span class="font-medium text-lightestSlate">dbt data models</span> and launching real-time Spark and Kafka streaming pipelines, I specialize in bridging deep technical execution with executive decision-making.
+            </p>
+            <p>
+              I have extensive experience leading cross-functional teams and partnering with global stakeholders to translate business requirements into technical solutions and centralized metrics that drive measurable operational ROI and revenue impact.
+            </p>
+            <p>
+              My passion is data mining and uncovering insights. I believe data is one of the most powerful tools for telling stories and solving real-world problems. I'm always focused on building clean, reliable systems that let teams move faster with confidence.
+            </p>
+            <blockquote class="border-l-2 border-accent/60 pl-4 italic text-lightSlate">
+              "I propose to consider the question, 'Can machines think?'"
+              <span class="mt-1 block font-mono text-xs not-italic text-slateText">— Alan Turing, father of Modern Computer Science and Artificial Intelligence</span>
+            </blockquote>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="mb-20 scroll-mt-24 lg:mb-28" aria-label="Work experience">
+          <div class="sticky top-0 z-20 -mx-6 mb-6 bg-navy/80 px-6 py-4 backdrop-blur lg:sr-only">
+            <h2 class="font-mono text-sm font-bold uppercase tracking-widest text-lightestSlate">Experience</h2>
+          </div>
+          <ol class="group/list space-y-10">
+
+            <!-- Salesforce -->
+            <li class="group relative grid gap-4 rounded-lg p-4 transition hover:bg-lightNavy/60 sm:grid-cols-8">
+              <header class="z-10 font-mono text-xs font-medium uppercase tracking-wide text-slate-400 sm:col-span-2 sm:pt-1">
+                2022 — 2026
+              </header>
+              <div class="z-10 sm:col-span-6">
+                <h3 class="text-base font-semibold leading-snug text-lightestSlate group-hover:text-accent transition">
+                  Senior Data Engineer · Salesforce
+                </h3>
+                <ul class="mt-3 list-disc space-y-2 pl-4 text-sm leading-relaxed text-slateText">
+                  <li>Architected and scaled a 50+ TB Big Data Analytics Platform on AWS S3 and Snowflake using Spark, AWS Glue, Airflow, and dbt Medallion Architecture (Bronze–Gold) for Solution Engineering and RevOps.</li>
+                  <li>Designed scalable dimensional models and One Big Table (OBT) data marts in dbt to centralize Quote-to-Cash reporting and establish single-source-of-truth executive KPIs.</li>
+                  <li>Coached and mentored a team of three engineers, establishing data quality guardrails, CI/CD standards, and stakeholder-aligned SLA monitoring.</li>
+                </ul>
+                <ul class="mt-4 flex flex-wrap gap-2" aria-label="Technologies used">
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">Snowflake</li>
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">dbt</li>
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">AWS S3 & Glue</li>
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">Airflow</li>
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">PySpark</li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- Foot Locker -->
+            <li class="group relative grid gap-4 rounded-lg p-4 transition hover:bg-lightNavy/60 sm:grid-cols-8">
+              <header class="z-10 font-mono text-xs font-medium uppercase tracking-wide text-slate-400 sm:col-span-2 sm:pt-1">
+                2019 — 2022
+              </header>
+              <div class="z-10 sm:col-span-6">
+                <h3 class="text-base font-semibold leading-snug text-lightestSlate group-hover:text-accent transition">
+                  Data Engineer · Foot Locker
+                </h3>
+                <ul class="mt-3 list-disc space-y-2 pl-4 text-sm leading-relaxed text-slateText">
+                  <li>Built large-scale streaming and batch pipelines using Spark, Kafka, Airflow, Databricks, Snowflake, AWS, and Java Spring Boot to support enterprise retail analytics.</li>
+                  <li>Engineered geospatial analytics pipelines leveraging GeoMesa spatial joins and deployed cloud-native microservices backed by CosmosDB, Terraform, and Kubernetes.</li>
+                  <li>Operationalized AI/ML models and tracking workflows using MLflow to enable faster experimentation and reliable production deployment.</li>
+                </ul>
+                <ul class="mt-4 flex flex-wrap gap-2" aria-label="Technologies used">
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">Kafka</li>
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">Databricks</li>
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">GeoMesa</li>
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">MLflow</li>
+                  <li class="rounded-full bg-accent/10 px-3 py-1 font-mono text-xs text-accent">Kubernetes</li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- John Wiley & Sons -->
+            <li class="group relative grid gap-4 rounded-lg p-4 transition hover:bg-lightNavy/60 sm:grid-cols-8">
+              <header class="z-10 font-mono text-xs font-medium uppercase tracking-wide text-slate-400 sm:col-span-2 sm:pt-1">
+                Prior Role
+              </header>
+              <div class="z-10 sm:col-span-6">
+                <h3 class="text-base font-semibold leading-snug text-lightestSlate group-hover:text-accent transition">
+                  Data Engineering & Analytics · John Wiley & Sons
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-slateText">
+                  Developed ETL workflows, reporting pipelines, and analytics datasets supporting global publishing operations and business intelligence teams.
+                </p>
+              </div>
+            </li>
+
+            <!-- Rutgers University -->
+            <li class="group relative grid gap-4 rounded-lg p-4 transition hover:bg-lightNavy/60 sm:grid-cols-8">
+              <header class="z-10 font-mono text-xs font-medium uppercase tracking-wide text-slate-400 sm:col-span-2 sm:pt-1">
+                Academic
+              </header>
+              <div class="z-10 sm:col-span-6">
+                <h3 class="text-base font-semibold leading-snug text-lightestSlate group-hover:text-accent transition">
+                  Graduate Assistant · Rutgers University
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-slateText">
+                  Taught and reviewed Computer Science coursework, mentored students on algorithms and data structures, and supported faculty research initiatives.
+                </p>
+              </div>
+            </li>
+
+          </ol>
+        </section>
+
+        <!-- CORE STACK SECTION -->
+        <section id="stack" class="mb-20 scroll-mt-24 lg:mb-28" aria-label="Core technical stack">
+          <div class="sticky top-0 z-20 -mx-6 mb-6 bg-navy/80 px-6 py-4 backdrop-blur lg:sr-only">
+            <h2 class="font-mono text-sm font-bold uppercase tracking-widest text-lightestSlate">Core Stack</h2>
+          </div>
+          <div class="grid gap-6 sm:grid-cols-2">
+            <div class="rounded-lg border border-lightestNavy/70 bg-lightNavy/40 p-5">
+              <h3 class="font-mono text-xs font-medium uppercase tracking-wider text-accent">Transformation & Modeling</h3>
+              <p class="mt-3 text-sm leading-relaxed text-lightSlate">
+                dbt, Medallion Architecture (Bronze/Silver/Gold), Dimensional Modeling, One Big Table (OBT)
+              </p>
+            </div>
+            <div class="rounded-lg border border-lightestNavy/70 bg-lightNavy/40 p-5">
+              <h3 class="font-mono text-xs font-medium uppercase tracking-wider text-accent">Languages & Compute</h3>
+              <p class="mt-3 text-sm leading-relaxed text-lightSlate">
+                Python, SQL, Java, Apache Spark (PySpark), EMR, GeoMesa
+              </p>
+            </div>
+            <div class="rounded-lg border border-lightestNavy/70 bg-lightNavy/40 p-5">
+              <h3 class="font-mono text-xs font-medium uppercase tracking-wider text-accent">Data Platforms & Storage</h3>
+              <p class="mt-3 text-sm leading-relaxed text-lightSlate">
+                Snowflake, Databricks, Amazon Redshift, Azure Data Lake (ADLS), Postgres
+              </p>
+            </div>
+            <div class="rounded-lg border border-lightestNavy/70 bg-lightNavy/40 p-5">
+              <h3 class="font-mono text-xs font-medium uppercase tracking-wider text-accent">Orchestration, Cloud & BI</h3>
+              <p class="mt-3 text-sm leading-relaxed text-lightSlate">
+                Airflow, Kafka, AWS, AWS Glue, Azure, Fivetran, MLflow, Jenkins, Tableau, Power BI
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="mb-20 scroll-mt-24 lg:mb-28" aria-label="Selected projects">
+          <div class="sticky top-0 z-20 -mx-6 mb-6 bg-navy/80 px-6 py-4 backdrop-blur lg:sr-only">
+            <h2 class="font-mono text-sm font-bold uppercase tracking-widest text-lightestSlate">Projects</h2>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <a
+              href="http://default-risk.herokuapp.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group rounded-lg border border-lightestNavy/70 bg-lightNavy/40 p-5 transition hover:-translate-y-0.5 hover:border-accent/40 hover:bg-lightNavy"
+            >
+              <div class="flex items-center justify-between">
+                <h3 class="font-semibold text-lightestSlate group-hover:text-accent">Default Risk Prediction App</h3>
+                <span class="font-mono text-xs text-slate-400">↗</span>
+              </div>
+              <p class="mt-2 text-sm text-slateText">
+                End-to-end machine learning web application for assessing credit default risk.
+              </p>
+            </a>
+
+            <a
+              href="https://github.com/jayborkar"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group rounded-lg border border-lightestNavy/70 bg-lightNavy/40 p-5 transition hover:-translate-y-0.5 hover:border-accent/40 hover:bg-lightNavy"
+            >
+              <div class="flex items-center justify-between">
+                <h3 class="font-semibold text-lightestSlate group-hover:text-accent">GitHub Portfolio & Labs</h3>
+                <span class="font-mono text-xs text-slate-400">↗</span>
+              </div>
+              <p class="mt-2 text-sm text-slateText">
+                Explore open-source data engineering pipelines, SQL modeling patterns, and Python utilities on GitHub.
+              </p>
+            </a>
+          </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="mb-20 scroll-mt-24 lg:mb-24" aria-label="Education">
+          <div class="sticky top-0 z-20 -mx-6 mb-6 bg-navy/80 px-6 py-4 backdrop-blur lg:sr-only">
+            <h2 class="font-mono text-sm font-bold uppercase tracking-widest text-lightestSlate">Education</h2>
+          </div>
+          <div class="space-y-6">
+            <div class="rounded-lg border border-lightestNavy/70 bg-lightNavy/30 p-5">
+              <h3 class="font-semibold text-lightestSlate">Columbia University</h3>
+              <p class="mt-1 text-sm text-lightSlate">Executive Program, Business Administration & Management</p>
+            </div>
+            <div class="rounded-lg border border-lightestNavy/70 bg-lightNavy/30 p-5">
+              <h3 class="font-semibold text-lightestSlate">Rutgers University</h3>
+              <p class="mt-1 text-sm text-lightSlate">Master of Science, Computer Science (Data Science)</p>
+            </div>
+            <div class="rounded-lg border border-lightestNavy/70 bg-lightNavy/30 p-5">
+              <h3 class="font-semibold text-lightestSlate">Birla Institute of Technology</h3>
+              <p class="mt-1 text-sm text-lightSlate">Bachelor of Engineering, Computer Science</p>
+              <p class="mt-1 font-mono text-xs text-slate-400">Top 1% CS & Engineering Institute in India</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="border-t border-lightestNavy/60 pt-8 text-sm text-slate-400">
+          <p>© 2026 Jay Borkar. Built with clean HTML, Tailwind CSS, and deployed on GitHub Pages.</p>
+        </footer>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Interactive Spotlight & Scroll-Spy -->
+  <script>
+    const spotlight = document.getElementById('spotlight');
+    window.addEventListener('mousemove', (e) => {
+      spotlight.style.background = `radial-gradient(600px at ${e.clientX}px ${e.clientY}px, rgba(29, 78, 216, 0.12), transparent 80%)`;
+    });
+
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((link) => {
+              link.classList.remove('active');
+              if (link.getAttribute('href') === `#${entry.target.id}`) {
+                link.classList.add('active');
+              }
+            });
+          }
+        });
+      },
+      { rootMargin: '-30% 0px -60% 0px' }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+  </script>
+</body>
+</html>
